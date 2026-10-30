@@ -17,6 +17,11 @@
         ddclient
         user-auth
       ])
+      ++ (with inputs.self.modules.selfhosting; [
+        caddy
+        authelia
+        headscale
+      ])
       ++ (with inputs.self.modules.common; [
         cli
         gc
