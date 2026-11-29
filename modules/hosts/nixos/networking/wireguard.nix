@@ -18,6 +18,7 @@ _: {
           allowedIPs = ["10.0.0.1/32"];
           endpoint = "tamasi.dev:51820";
           persistentKeepalive = 25;
+          dynamicEndpointRefreshSeconds = 60;
         }
       ];
     };
