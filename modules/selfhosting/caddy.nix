@@ -30,8 +30,8 @@ _: {
       virtualHosts = {
         "*.tamasi.dev".extraConfig = "abort";
 
-        "auth.tamasi.dev".extraConfig = "reverse_proxy 127.0.0.1:9091";
-        "headscale.tamasi.dev".extraConfig = "reverse_proxy 127.0.0.1:8080";
+        "auth.tamasi.dev".extraConfig = "reverse_proxy ${config.containers.authelia.localAddress}:9091";
+        "headscale.tamasi.dev".extraConfig = "reverse_proxy ${config.containers.headscale.localAddress}:8080";
       };
     };
   };

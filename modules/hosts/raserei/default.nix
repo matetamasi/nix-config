@@ -15,10 +15,12 @@
         ssh
         wireguard
         ddclient
+        tailscale
         user-auth
       ])
       ++ (with inputs.self.modules.selfhosting; [
         caddy
+        containers
         authelia
         headscale
       ])
@@ -44,6 +46,13 @@
           networking = {
             hostName = "raserei";
             hostId = "8d9adac9";
+            nat = {
+              enable = true;
+              internalInterfaces = ["ve-+"];
+              externalInterface = "eno1";
+            };
+            # Leave the container veth interfaces to nixos-containers
+            networkmanager.unmanaged = ["interface-name:ve-*"];
           };
           features.impermanence.enable = false;
 
