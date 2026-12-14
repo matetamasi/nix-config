@@ -301,7 +301,6 @@
           dwindle_horizontal_split = 0;
           dwindle_vertical_split = 0;
           dwindle_preserve_split = 0;
-          dwindle_smart_resize = 0;
           dwindle_drop_simple_split = 0;
           dwindle_manual_split = 1;
 
@@ -335,7 +334,6 @@
           enable_floating_snap = 0;
           snap_distance = 30;
           drag_tile_to_tile = 1;
-          drag_tile_small = 1;
           cursor_theme = "Bibata-Modern-Classic";
           cursor_size = 24;
         };
