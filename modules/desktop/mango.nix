@@ -232,7 +232,7 @@
             "SUPER,DOWN,viewtoright_have_client"
           ];
           animations = 1;
-          layer_animations = 1;
+          layer_animations = 0;
           animation_type_open = "zoom";
           animation_type_close = "zoom";
           animation_fade_in = 1;
