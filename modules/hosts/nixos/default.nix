@@ -40,6 +40,7 @@
         dms
         terminal
         stylix
+        syncthing
       ])
       ++ [
         ({

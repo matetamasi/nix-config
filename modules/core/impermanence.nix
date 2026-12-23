@@ -80,6 +80,7 @@ _: {
               "Gaming"
               "Documents"
               "Pictures"
+              "Sync"
 
               # # Winboat
               "winboat"
