@@ -41,6 +41,7 @@
         terminal
         stylix
         yubikey
+        syncthing
       ])
       ++ [
         ({

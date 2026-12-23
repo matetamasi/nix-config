@@ -109,6 +109,12 @@ _: {
               type = "zfs_fs";
               mountpoint = "/tank/backups";
             };
+            # Created by hand on the existing pool:
+            # zfs create -o mountpoint=/tank/syncthing tank/syncthing
+            syncthing = {
+              type = "zfs_fs";
+              mountpoint = "/tank/syncthing";
+            };
           };
         };
       };

@@ -19,4 +19,10 @@ in {
   "authelia-users.age".publicKeys = [raserei];
   "headscale-oidc-client-secret.age".publicKeys = [raserei];
   "authelia-smtp.age".publicKeys = [raserei];
+
+  # Syncthing device identities
+  "syncthing-raserei-cert.age".publicKeys = [raserei];
+  "syncthing-raserei-key.age".publicKeys = [raserei];
+  "syncthing-nixos-cert.age".publicKeys = [nixos];
+  "syncthing-nixos-key.age".publicKeys = [nixos];
 }

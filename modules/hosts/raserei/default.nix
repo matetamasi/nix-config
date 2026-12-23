@@ -23,6 +23,7 @@
         containers
         authelia
         headscale
+        syncthing
       ])
       ++ (with inputs.self.modules.common; [
         cli
