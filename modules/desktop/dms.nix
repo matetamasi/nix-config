@@ -26,6 +26,7 @@
 
     # NixOS
     hardware.i2c.enable = true;
+    services.upower.enable = true; # DMS battery
     users.users.${config.user.name}.extraGroups = ["i2c"];
 
     programs.dms-greeter = {
