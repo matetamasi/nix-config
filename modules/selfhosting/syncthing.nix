@@ -78,14 +78,20 @@ _: {
                 crashReportingEnabled = false;
               };
 
-              devices.nixos = {
-                id = "LBGDZTC-3TPSJCX-T5QDK2C-HI54YD2-KYXCQCB-5H3WFXF-KZQV4YU-LNOVFQZ";
-                addresses = ["tcp://nixos.ts.tamasi.dev:22000" "quic://nixos.ts.tamasi.dev:22000"];
+              devices = {
+                nixos = {
+                  id = "LBGDZTC-3TPSJCX-T5QDK2C-HI54YD2-KYXCQCB-5H3WFXF-KZQV4YU-LNOVFQZ";
+                  addresses = ["tcp://nixos.ts.tamasi.dev:22000" "quic://nixos.ts.tamasi.dev:22000"];
+                };
+                mamsi-valbann-8 = {
+                  id = "IXH62WF-5F7VQYM-AUVU5MU-CUBLI3A-W4U72A5-T3N7KXB-J7QZMY3-TFRVNQP";
+                  addresses = ["tcp://mamsi-valbann-8.ts.tamasi.dev:22000" "quic://mamsi-valbann-8.ts.tamasi.dev:22000"];
+                };
               };
 
               folders.Sync = {
                 path = "/var/lib/syncthing/Sync";
-                devices = ["nixos"];
+                devices = ["nixos" "mamsi-valbann-8"];
                 versioning = {
                   type = "staggered";
                   params = {
