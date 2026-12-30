@@ -93,7 +93,7 @@
 
           users.users = {
             root.hashedPasswordFile = "/persist/passwords/root.pass";
-            ${config.user.name}. hashedPasswordFile = "/persist/passwords/${config.user.name}.pass";
+            ${config.user.name}.hashedPasswordFile = "/persist/passwords/${config.user.name}.pass";
           };
 
           # Bootloader

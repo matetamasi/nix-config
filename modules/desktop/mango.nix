@@ -292,7 +292,6 @@
           trackpad_middle_button_emulation = 1;
 
           sloppy_focus = 0;
-          enable_hotarea = 0;
           overview_gap_inner = 5;
           overview_gap_outer = 15;
 

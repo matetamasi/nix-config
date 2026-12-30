@@ -14,7 +14,7 @@ _: {
     };
     users.users = {
       root.hashedPasswordFile = config.age.secrets.root-password.path;
-      ${config.user.name}. hashedPasswordFile = config.age.secrets.matetamasi-password.path;
+      ${config.user.name}.hashedPasswordFile = config.age.secrets.matetamasi-password.path;
     };
   };
 }
