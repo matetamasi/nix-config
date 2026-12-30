@@ -1,5 +1,7 @@
 _: {
   flake.modules.raserei."disko" = _: {
+    boot.zfs.extraPools = ["tank"]; # mountpoints handled by zfs
+
     disko.devices = {
       disk = {
         main = {
@@ -98,22 +100,20 @@ _: {
           rootFsOptions = {
             compression = "zstd";
             "com.sun:auto-snapshot" = "false";
+            mountpoint = "/tank";
           };
-          mountpoint = "/tank";
           datasets = {
             root = {
               type = "zfs_fs";
-              mountpoint = "/tank/data";
+              options.mountpoint = "/tank/data";
             };
             backups = {
               type = "zfs_fs";
-              mountpoint = "/tank/backups";
+              options.mountpoint = "/tank/backups";
             };
-            # Created by hand on the existing pool:
-            # zfs create -o mountpoint=/tank/syncthing tank/syncthing
             syncthing = {
               type = "zfs_fs";
-              mountpoint = "/tank/syncthing";
+              options.mountpoint = "/tank/syncthing";
             };
           };
         };
