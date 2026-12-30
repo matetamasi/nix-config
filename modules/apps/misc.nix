@@ -12,6 +12,8 @@ _: {
         ".config/chromium"
         ".gemini"
         ".config/keepassxc"
+        ".config/qBittorrent"
+        ".local/share/qBittorrent"
       ];
     };
 
